@@ -1,3 +1,6 @@
 {
-  "parent": "minecraft:item/fermented_spider_eye"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ashen_moth:item/larval_husk"
+  }
 }

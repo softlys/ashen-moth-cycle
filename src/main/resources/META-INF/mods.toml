@@ -3,8 +3,9 @@ loaderVersion="[47,)"
 license="All rights reserved"
 [[mods]]
 modId="ashen_moth"
-version="1.0.0"
+version="1.1.0"
 displayName="Ashen Moth Cycle"
+logoFile="badge.png"
 authors="softlys"
 description="Raise a larva, feed it leaves and protect its cocoon for two in-game days before the moth emerges."
 [[dependencies.ashen_moth]]

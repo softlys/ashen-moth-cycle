@@ -2,11 +2,19 @@
 
 Raise a larva, feed it leaves and protect its cocoon for two in-game days before the moth emerges.
 
-[Download the Forge JAR](https://github.com/softlys/ashen-moth-cycle/releases/download/v1.0.0/ashen_moth-1.0.0.jar) · [Java source and tests](src/main/java/dev/softlys/ashen_moth/AshenMoth.java)
+[Download the Forge JAR](https://github.com/softlys/ashen-moth-cycle/releases/download/v1.1.0/ashen_moth-1.1.0.jar) · [Java source and tests](src/main/java/dev/softlys/ashen_moth/AshenMoth.java)
+
+![Ashen Moth Cycle art](art/items.gif)
+
+[Technical audit](docs/AUDIT.md) · [Design case](docs/CASE_STUDY.md) · [Test record](QA_REPORT.md) · [Release notes](CHANGELOG.md)
+
+## What's new in 1.1
+
+Only the breeder can feed leaves and pollinate a cocoon. Bring one poppy, one dandelion and one cornflower in any order. Each distinct flower advances development by 16,000 ticks. With all three, hatching is possible at the next one-second check if the adult has room.
 
 ## Play
 
-Use **Minecraft Java 1.20.1**, **Forge 47.4.20** and Java 17. Copy the JAR into the mods directory of your Forge profile. For multiplayer install the same version on the server and clients. Try it in a new test world first.
+Use **Minecraft Java 1.20.1**, **Forge 47.4.20** and Java 17. Copy the JAR into the mods directory of your Forge profile. For multiplayer install the same version on the server and clients. Try it in a new test world first. This mod runs independently and requires no other gameplay mods. Replace any previous version before launching.
 
 Use a Larval Husk on the ground, then feed the named larva any three leaf blocks by right-clicking it. It becomes a stationary cocoon. After 48,000 world ticks the cocoon turns into a flying adult. The timer uses game time, so sleeping does not skip it. The moth glows at night. Every fifth hatch for a nearby breeder is a rare variant.
 
@@ -27,4 +35,8 @@ gradle build
 gradle runGameTestServer
 ```
 
-The first build downloads Forge and the official mappings. The reobfuscated mod is in `build/libs/ashen_moth-1.0.0.jar`. The GameTest server uses the included 5 × 5 fixture. Test cases include `metamorphosis`, `unchangedHost`. They exercise selected rules, not a complete multiplayer playthrough.
+The first build downloads Forge and the official mappings. The reobfuscated mod is in `build/libs/ashen_moth-1.1.0.jar`. The GameTest server uses the included 5 × 5 fixture. See the QA report for coverage and outstanding playtests.
+
+## Art and sound
+
+The preview above uses the shipped pixel artwork. The editable palette, layer coordinates and three-note score are in [art/source](art/source). The mod loads its finished resources from [src/main/resources](src/main/resources). See the [contribution guide](CONTRIBUTING.md) to regenerate them.
